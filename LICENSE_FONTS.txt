@@ -1,0 +1,2 @@
+Noto Naskh Arabic (c) The Noto Project Authors, licensed under the SIL Open Font License 1.1.
+https://github.com/notofonts/arabic
