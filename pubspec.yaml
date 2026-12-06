@@ -20,6 +20,12 @@ dependencies:
   pdf: ^3.11.3
   share_plus: ^11.0.0
 
+# image 4.11.0 calls ZLibDecoder.decodeLazy. Dart 3.9 can only use pdf
+# 3.12, which allows archive <4.1.0, and archive 4.0.9 has no decodeLazy.
+# 4.10.2 is the newest image release that still builds on that archive.
+dependency_overrides:
+  image: 4.10.2
+
 dev_dependencies:
   flutter_test:
     sdk: flutter
